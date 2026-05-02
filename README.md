@@ -1,1 +1,1 @@
-Repository for a shopping lisst app
+Repository for a shopping list app
